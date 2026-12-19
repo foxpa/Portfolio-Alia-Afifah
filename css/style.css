@@ -266,3 +266,25 @@ footer{padding-block:28px 40px;color:var(--ink-2);font-size:.9rem}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+/* Show full project & modal images without cropping */
+.media img,
+.dlg-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.dlg-media {
+  height: auto;
+  min-height: 220px;
+  max-height: 460px;
+}
+
+.dlg-media img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+}

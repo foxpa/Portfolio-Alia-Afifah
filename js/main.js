@@ -156,6 +156,98 @@
       "Database Management",
       "XAMPP"
     ]
+  },
+  {
+    id: "camprush",
+    title: "CampRush: Campus Event & Opportunity Platform",
+    cat: ["web"],
+    status: "ENT600 Group Project, interactive prototype",
+    icon: "web",
+    tone: "p1",
+    summary: "Designed and built a mobile-friendly web prototype that centralises campus events, recommendations, RSVP, and code-based attendance tracking for UiTM students, clubs, and administrators.",
+    note: "Interactive frontend prototype using browser localStorage and demo data; validated through a survey of 38 UiTM students.",
+    question: "Campus event announcements are scattered across WhatsApp, Telegram, and social media, causing 65.8% of surveyed students to miss events due to late information.",
+    how: [
+      "Surveyed 38 UiTM students to identify pain points including chat overload (63.2%) and class clashes (55.3%).",
+      "Created a Customer Trend Canvas, idea screening matrix, and NABC analysis to prioritise core features.",
+      "Built an interactive HTML, CSS, and JavaScript prototype covering student, organiser, and administrator roles.",
+      "Implemented rule-based event recommendations, one-click RSVP with live seat counts, calendar view, and check-in code verification."
+    ],
+    tags: [
+      "HTML/CSS",
+      "JavaScript",
+      "UI/UX Prototyping",
+      "User Research"
+    ]
+  },
+  {
+    id: "panic-buying-abm",
+    title: "Agent-Based Simulation of Panic Buying Cascades",
+    cat: ["ai"],
+    status: "ISP623 Group Project, completed",
+    icon: "sprout",
+    tone: "p2",
+    summary: "Simulated how rumour-driven fear spreads across a supermarket and triggers stock-outs using NetLogo, comparing purchase limits, restock announcements, and staff reassurance across 2,550 BehaviorSpace runs.",
+    note: "Model parameters are assumed rather than calibrated to real retail sales data; results show a possible tipping region between contagion rates of 0.4 and 0.6.",
+    question: "How does fear spreading among shoppers trigger panic buying cascades, and how well do purchase limits, restock announcements, and staffing levels prevent empty shelves?",
+    how: [
+      "Developed gossip.nls to trigger the shortage rumour at tick 20 and update shopper fear based on nearby empty shelves and neighbouring shoppers.",
+      "Collaborated on a modular NetLogo 7.0.4 model with shoppers, staff, policy, and metrics modules version-controlled on GitHub.",
+      "Ran edge-case verification tests and analysed 2,550 BehaviorSpace simulation runs across Experiments A to D with 95% confidence intervals.",
+      "Found that a two-item purchase limit cut mean empty shelves from 12.98% to 0.81% at a 0.7 contagion rate, while balancing rationed trips."
+    ],
+    tags: [
+      "NetLogo",
+      "Agent-Based Modelling",
+      "BehaviorSpace",
+      "Data Analysis"
+    ]
+  },
+  {
+    id: "urban-disaster-mas",
+    title: "Autonomous Urban Disaster Relief & Triage MAS",
+    cat: ["ai"],
+    status: "ISP623 Individual Design Report",
+    icon: "pin",
+    tone: "p3",
+    summary: "Designed a decentralised Belief-Desire-Intention (BDI) Multi-Agent System coordinating a UAV drone, ground medic rover, and supply dispatch agent for urban earthquake response without a central controller.",
+    note: "Architectural design and formal specification only; physical deployment and simulation tuning are outside the scope of this report.",
+    question: "How can specialised autonomous agents coordinate survivor detection, route assessment, and emergency supply delivery under partial observability and unreliable communication?",
+    how: [
+      "Classified the earthquake environment and formulated percept sets, action sets, and confidence-based belief updates for all three agents.",
+      "Selected a BDI architecture with a single-minded commitment strategy and event-based reconsideration gates (G0 to G4).",
+      "Specified agent roles, permissions, liveness/safety invariants, and FIPA-ACL peer-to-peer protocols using the Gaia methodology.",
+      "Defined autonomy boundaries requiring human supervisor approval for safety-critical actions, plus failure-handling and timeout rules."
+    ],
+    tags: [
+      "Multi-Agent Systems",
+      "BDI Architecture",
+      "Gaia Methodology",
+      "FIPA-ACL"
+    ]
+  },
+  {
+    id: "cross-border-logistics",
+    title: "Semantic Protocol for Cross-Border Logistics & Customs",
+    cat: ["ai"],
+    status: "ISP623 Individual Specification Report",
+    icon: "chat",
+    tone: "p4",
+    summary: "Specified a semantic communication and coordination protocol for Freight Forwarder, Terminal Crane, and Customs Inspection agents using an OWL DL ontology, FIPA-ACL speech acts, and the Contract Net Protocol.",
+    note: "Formal specification with worked calculations and deadlock-freedom proofs; not yet simulated on a FIPA-compliant platform.",
+    question: "How can autonomous agents from separate authorities share a common vocabulary, negotiate perishable cargo transfers, and execute a joint plan without deadlock?",
+    how: [
+      "Built the CBLC OWL DL ontology (TBox, ABox, DL axioms, and RDF Turtle) to map heterogeneous forwarder, terminal, and customs vocabularies.",
+      "Formalised FIPA-ACL speech acts (cfp, propose, accept-proposal, request, inform) with feasibility preconditions, rational effects, and exception states.",
+      "Modelled decentralised task allocation with Contract Net and a normalised multi-criteria utility function balancing cold-chain exposure, cost, and ETA.",
+      "Proved schedulability via a precedence DAG (43 min critical path vs 90 min deadline) and deadlock freedom using strict resource ordering, leases, and ageing priority."
+    ],
+    tags: [
+      "OWL DL / RDF",
+      "FIPA-ACL",
+      "Contract Net Protocol",
+      "Multi-Agent Systems"
+    ]
   }
 ];
   var FILTERS=[
