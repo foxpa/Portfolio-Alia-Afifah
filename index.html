@@ -1,0 +1,253 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alia Afifah | Portfolio</title>
+<meta name="description" content="Portfolio of Alia Afifah, Information Systems (Intelligent Systems Engineering) student at UiTM Kedah, seeking an AI, data analytics or software engineering internship from March to June 2027.">
+<meta name="theme-color" content="#F6F8F6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alia Afifah | Portfolio">
+<meta property="og:description" content="Portfolio of Alia Afifah, Information Systems (Intelligent Systems Engineering) student at UiTM Kedah, seeking an AI, data analytics or software engineering internship from March to June 2027.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Alia Afifah, back to top"><i aria-hidden="true">AA</i>Alia Afifah</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button"></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid" id="hero">
+      <div class="hero-text">
+        <p class="hello">Hello, I'm</p>
+        <h1>Alia Afifah</h1>
+        <p class="role">Information Systems undergraduate specialising in Intelligent Systems Engineering at UiTM Kedah.</p>
+        <p class="typed-line">Interested in <span id="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span><span class="sr">AI development, data analytics and software engineering</span></p>
+        <div>
+          <p class="lead">I build with Python, machine learning and IoT. I am looking for an internship from March to June 2027 where I can apply technical and analytical problem-solving.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo" id="heroPhoto">
+        <figure class="photo">
+          <div class="photo-bg" aria-hidden="true"></div>
+          <!-- Put your photo at images/profile.jpg (portrait, about 800 x 1000 px). Until then the initials show. -->
+          <div class="photo-frame">
+            <span class="photo-fallback" aria-hidden="true">AA</span>
+            <img src="images/profile.jpg" alt="Portrait of Alia Afifah" width="800" height="1000" data-optional>
+          </div>
+        </figure>
+        <div class="badge b1">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span>
+          <span><b>CGPA 3.65</b><small>Dean's List</small></span>
+        </div>
+        <div class="badge b2">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
+          <span><b>Internship</b><small>Mar to Jun 2027</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>About me</h2></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I have a foundation in programming, data handling and intelligent systems. So far I have built a sentiment analysis pipeline, an IoT plant monitor and an AI prototype for a hackathon, and I am developing a deepfake image detector for my Final Year Project.</p>
+        <p>Outside class, I contribute to technical and university activities through the COSMIC club, workshop facilitation and student engagement programmes.</p>
+      </div>
+      <ul class="bring">
+        <li class="reveal"><b>Workplace experience</b><span>Built a PHP and SQL dashboard as an intern at JPN Kelantan.</span></li>
+        <li class="reveal"><b>Machine learning in practice</b><span>Compared four classifiers on about 2,400 reviews, using cross-validation and SMOTE.</span></li>
+        <li class="reveal"><b>Technical engagement</b><span>Facilitated Computer Science and MakerTech activities and supported technical challenges at university programmes.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Projects</h2>
+      <p class="sec-intro">Filter by area, then open a card for the question, the method and the tools.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No projects in this area yet.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Experience</h2></div>
+    <div class="xp">
+
+      <div>
+        <h3>Education</h3>
+        <ol class="tl">
+          <li class="reveal">
+            <span class="when">Mar 2025 to Oct 2027</span>
+            <h4>Bachelor of Information Systems (Hons) Intelligent Systems Engineering</h4>
+            <p class="org">Universiti Teknologi MARA (UiTM) Sungai Petani, Kedah</p>
+            <p class="meta">CGPA 3.65 | Dean's List</p>
+            <ul><li>Artificial Intelligence, Data Mining, Business Data Analytics, Knowledge Based Systems, Machine Learning, Optimization Algorithm and Applications</li></ul>
+          </li>
+          <li class="reveal">
+            <span class="when">Mar 2022 to Oct 2024</span>
+            <h4>Diploma in Computer Science</h4>
+            <p class="org">Universiti Teknologi MARA (UiTM) Machang, Kelantan</p>
+            <p class="meta">CGPA 3.34</p>
+            <ul><li>Object-Oriented Programming, Data Structures, Database Management, Information System Development, Web and Mobile Application Development</li></ul>
+          </li>
+        </ol>
+      </div>
+
+      <div>
+        <h3>Work and leadership</h3>
+        <ol class="tl">
+
+          <li class="reveal">
+            <div class="media" style="--tone:var(--p1)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 4v2"/></svg>
+              <img src="images/leadership/cosmic.jpg" alt="COSMIC Club multimedia activities" loading="lazy" decoding="async" data-optional>
+            </div>
+            <span class="when">Jan 2026 to present</span>
+            <h4>Multimedia Exco</h4>
+            <p class="org">COSMIC Club, UiTM Kedah</p>
+            <ul>
+              <li>Created promotional materials and supported event publicity, photography and multimedia documentation.</li>
+              <li>Contributed to the preparation of visual materials for club activities and university programmes.</li>
+            </ul>
+          </li>
+
+          <li class="reveal">
+            <div class="media" style="--tone:var(--p3)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4M8 9l2 2-2 2M13 13h3"/></svg>
+              <img src="images/leadership/sulam-makertech.jpg" alt="MakerTech workshop and laser engraving activities at Kedah Digital Festival 2026" loading="lazy" decoding="async" data-optional>
+            </div>
+            <span class="when">Jul to Sep 2026</span>
+            <h4>Workshop and Laser Engraving Booth Facilitator</h4>
+            <p class="org">PROGRAM SULAM MAIN 2.0, Kedah Digital Festival 2026</p>
+            <ul>
+              <li>Guided primary school students in MakerTech activities, including project development, coding and troubleshooting.</li>
+              <li>Assisted with laser engraving demonstrations, design preparation, equipment operation and safety.</li>
+            </ul>
+          </li>
+
+          <li class="reveal">
+            <div class="media" style="--tone:var(--p4)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16M13 13h4M13 16h4"/></svg>
+              <img src="images/leadership/school-attack.jpg" alt="School Attack Computer Science workshop activities" loading="lazy" decoding="async" data-optional>
+            </div>
+            <span class="when">Date to be added</span>
+            <h4>Computer Science Workshop Facilitator and Multimedia Exco</h4>
+            <p class="org">School Attack – Karnival Teknologi &amp; Inovasi Digital</p>
+            <ul>
+              <li>Facilitated a Form 5 Computer Science workshop covering Logic Gates, Database and Entity Relationship Diagrams (ERD), Normalization, Java and SQL.</li>
+              <li>Supported students in understanding technical concepts and resolving learning-related difficulties.</li>
+              <li>Contributed to multimedia preparation by designing certificates and facilitator lanyards.</li>
+            </ul>
+            <p class="meta">Skills: Technical mentoring, Java, SQL, database concepts, problem-solving, graphic design and communication.</p>
+          </li>
+
+          <li class="reveal">
+            <div class="media" style="--tone:var(--p2)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+              <img src="images/leadership/x-hunt.jpg" alt="X-HUNT Code and Tag Challenge activity" loading="lazy" decoding="async" data-optional>
+            </div>
+            <span class="when">Date to be added</span>
+            <h4>Multimedia Committee and Checkpoint Facilitator</h4>
+            <p class="org">X-HUNT – Code &amp; Tag Challenge, COSMIC</p>
+            <ul>
+              <li>Prepared safety briefing and game-rules presentation materials for the activity.</li>
+              <li>Managed Checkpoint 2: Data Encryption and supported participants through the encryption challenge.</li>
+            </ul>
+            <p class="meta">Skills: Data encryption concepts, event coordination, presentation design, problem-solving and teamwork.</p>
+          </li>
+
+          <li class="reveal">
+            <div class="media" style="--tone:var(--p3)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14H3z"/><path d="M3 9h18M8 22h8M12 18v4"/><path d="M7 6.5h.01M10 6.5h.01"/></svg>
+              <img src="images/leadership/jpn-internship.jpg" alt="JPN Kelantan internship activities" loading="lazy" decoding="async" data-optional>
+            </div>
+            <span class="when">Sep 2024 to Feb 2025</span>
+            <h4>Intern, Sektor Pendidikan Khas</h4>
+            <p class="org">Jabatan Pendidikan Negeri Kelantan (JPN Kelantan)</p>
+            <ul>
+              <li>Developed a web dashboard using PHP, SQL, HTML and CSS to organise departmental information, organisational structure and schools offering PPKI.</li>
+              <li>Supported administrative operations, including data entry, record updates, document management and general office assistance.</li>
+              <li>Assisted staff with departmental events and related activities.</li>
+            </ul>
+          </li>
+
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Skills</h2>
+      <p class="sec-intro">Select a skill to highlight the projects that use it. Skills without a count come from coursework, work experience or everyday use.</p>
+    </div>
+    <div class="skills-bar">
+      <p id="skillStatus" role="status" aria-live="polite">Select a skill to see where I used it.</p>
+      <button class="chip-btn" id="skillClear" type="button" hidden>Clear</button>
+    </div>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <div>
+        <h2>Let's connect</h2>
+        <p>I am looking for an internship in AI development, data analytics or software engineering from March to June 2027. I would be glad to hear from you.</p>
+      </div>
+      <dl class="rows" id="rows"></dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Alia Afifah binti Hasbullah</div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+# Keep personal documents out of a public repo (phone, address, referee details)
+*.pdf
+*.docx
