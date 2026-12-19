@@ -21,11 +21,12 @@
     id:"deepfake",
     title:"Deepfake Facial Image Detection",
     cat:["ai"],
-    status:"Final Year Project, in development",
+    status:"Final Year Project, live demo",
     icon:"face",
     tone:"p3",
+    demo:"https://alia-deepfake-detection.streamlit.app/",
     summary:"Developing a deep learning-based system to classify facial images as real or fake, focusing on face-swapped content and the misuse of non-consensual media.",
-    note:"This project is currently in development. Model performance results will be added after the experiments and evaluation are completed.",
+    note:"Live prototype deployed on Streamlit Community Cloud using a fine-tuned ResNet50 model.",
     question:"AI-generated and manipulated facial images can be misused to create misleading or non-consensual media. This project investigates how deep learning can help distinguish authentic facial images from face-swapped images, with consideration for Malaysian facial media and image compression.",
     how:[
       "Develops a binary image classification approach to distinguish real facial images from fake or face-swapped images.",
@@ -40,10 +41,10 @@
       "Transfer Learning",
       "Image Classification",
       "Face-swap Detection",
+      "Streamlit",
       "Google Colab"
     ]
   },
-
   {
     id:"shopee",
     title:"Shopee Mobile Application Sentiment Analysis",
