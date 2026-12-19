@@ -111,6 +111,7 @@
     status:"Sime Darby Property Universities Hackathon",
     icon:"pin",
     tone:"p2",
+    demo:"https://kidtrace-ai.onrender.com/",
     summary:"Developed a prototype dashboard demonstrating how AI-assisted identification and monitoring could support responses to missing-child cases.",
     question:"When a child goes missing, relevant information needs to be reviewed and communicated efficiently. KidTrace explores the potential of AI-assisted technology to support identification and monitoring while keeping human review and response involved.",
     how:[
@@ -127,34 +128,6 @@
       "AI Prototyping",
       "Dashboard Development",
       "Hackathon"
-    ]
-  },
-
-  {
-    id:"jpn-dashboard",
-    title:"JPN Kelantan Department Information Dashboard",
-    cat:["web"],
-    status:"Internship project",
-    icon:"web",
-    tone:"p3",
-    summary:"Developed a web-based dashboard to organise and present departmental information, organisational structure and details of schools offering the Integrated Special Education Programme (PPKI).",
-    question:"Departmental information can be difficult to access when details are stored across different documents and records. This project aimed to organise important information about the Special Education Sector at JPN Kelantan into a centralised web dashboard for easier reference.",
-    how:[
-      "Developed a web-based dashboard during an internship at the Special Education Sector, JPN Kelantan.",
-      "Used PHP and SQL to support the system's functionality and data management.",
-      "Implemented the interface using HTML and CSS.",
-      "Organised departmental information, including the organisational structure and department-related details.",
-      "Included information about schools offering the Integrated Special Education Programme (PPKI).",
-      "Presented relevant departmental information such as vision, mission and basic SKPK information."
-    ],
-    tags:[
-      "PHP",
-      "SQL",
-      "HTML",
-      "CSS",
-      "Web Development",
-      "Database Management",
-      "XAMPP"
     ]
   },
   {
@@ -248,18 +221,44 @@
       "Contract Net Protocol",
       "Multi-Agent Systems"
     ]
+  },
+  {
+    id:"jpn-dashboard",
+    title:"JPN Kelantan Department Information Dashboard",
+    cat:["web"],
+    status:"Internship project",
+    icon:"web",
+    tone:"p3",
+    summary:"Developed a web-based dashboard to organise and present departmental information, organisational structure and details of schools offering the Integrated Special Education Programme (PPKI).",
+    question:"Departmental information can be difficult to access when details are stored across different documents and records. This project aimed to organise important information about the Special Education Sector at JPN Kelantan into a centralised web dashboard for easier reference.",
+    how:[
+      "Developed a web-based dashboard during an internship at the Special Education Sector, JPN Kelantan.",
+      "Used PHP and SQL to support the system's functionality and data management.",
+      "Implemented the interface using HTML and CSS.",
+      "Organised departmental information, including the organisational structure and department-related details.",
+      "Included information about schools offering the Integrated Special Education Programme (PPKI).",
+      "Presented relevant departmental information such as vision, mission and basic SKPK information."
+    ],
+    tags:[
+      "PHP",
+      "SQL",
+      "HTML",
+      "CSS",
+      "Web Development",
+      "Database Management",
+      "XAMPP"
+    ]
   }
 ];
   var FILTERS=[
-  ["all","All"],
-  ["ai","AI & ML"],
-  ["data","Data"],
-  ["iot","IoT"],
-  ["web","Web Development"]
-];
+    ["all","All"],
+    ["ai","AI & ML"],
+    ["data","Data"],
+    ["iot","IoT"],
+    ["web","Web Development"]
+  ];
   var GROUPS=[
-    ["Programming","p1",[
-  "Python","SQL","PHP","HTML","CSS","Java","JavaScript","C++"]],
+    ["Programming","p1",["Python","SQL","PHP","HTML","CSS","Java","JavaScript","C++"]],
     ["AI and data analytics","p3",["Deep Learning","Image Classification","Sentiment Analysis","Machine Learning","TF-IDF","SMOTE"]],
     ["Tools and platforms","p4",["Google Colab","Altair AI Studio (RapidMiner)","Streamlit","MySQL","MongoDB","XAMPP","Arduino IDE","Blynk IoT"]],
     ["Professional skills","p2",["Analytical thinking","Problem-solving","Technical troubleshooting","Teamwork","Communication"]],
@@ -321,8 +320,7 @@
     hero.addEventListener("pointerleave",function(){hp.style.setProperty("--mx",0);hp.style.setProperty("--my",0)});
   }
 
-  /* ---------- Optional images (a missing file is removed, so the icon and tint show instead) ---------- */
-  /* Project image files: images/projects/<project id>.jpg, for example images/projects/terralux.jpg */
+  /* ---------- Optional images ---------- */
   function projImg(p){return '<img src="images/projects/'+p.id+'.jpg" alt="'+p.title+' preview" loading="lazy" decoding="async" data-optional>'}
   function dropBroken(scope){(scope||document).querySelectorAll("img[data-optional]").forEach(function(i){if(i.complete&&i.naturalWidth===0)i.remove()})}
   document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&t.hasAttribute("data-optional"))t.remove()},true);
@@ -346,17 +344,91 @@
     list.forEach(function(p){
       var a=document.createElement("article");a.className="card reveal";a.setAttribute("data-id",p.id);
       if(activeSkill){a.classList.add(p.tags.indexOf(activeSkill)>-1?"is-match":"is-dim")}
-      a.innerHTML='<div class="media" style="--tone:var(--'+p.tone+')">'+icon(p.icon)+projImg(p)+'<span class="stat">'+p.status+'</span></div><div class="card-body"><h3><button type="button" aria-haspopup="dialog">'+p.title+'</button></h3><p>'+p.summary+'</p><div class="tags">'+p.tags.slice(0,4).map(function(t){return '<span class="tag">'+t+"</span>"}).join("")+(p.tags.length>4?'<span class="tag">+'+(p.tags.length-4)+"</span>":"")+'</div><span class="more" aria-hidden="true">View details →</span></div>';
+      a.innerHTML='<div class="media" style="--tone:var(--'+p.tone+')">'+icon(p.icon)+projImg(p)+'<span class="stat">'+p.status+'</span></div><div class="card-body"><h3><button type="button" aria-haspopup="dialog">'+p.title+'</button></h3><p>'+p.summary+'</p><div class="tags">'+p.tags.slice(0,4).map(function(t){return '<span class="tag">'+t+"</span>"}).join("")+(p.tags.length>4?'<span class="tag">+'+(p.tags.length-4)+"</span>":"")+'</div><span class="more" aria-hidden="true">Open case file →</span></div>';
       $("button",a).addEventListener("click",function(){openProject(p)});
       gridEl.appendChild(a);dropBroken(a);
     });
   }
+
+  /* ---------- Case-File Modal ---------- */
   var dlg=$("#dlg");
+  function buildDemoWidget(p){
+    if(p.id==="terralux"){
+      return '<div class="demo-card">'+
+        '<div class="demo-head"><b>TerraLux Live Preview</b><small>Sample readings</small></div>'+
+        '<div class="demo-row"><span>Soil moisture</span><strong id="tl-moist">42%</strong></div>'+
+        '<div class="demo-row"><span>Temperature</span><strong>28°C</strong></div>'+
+        '<div class="demo-row"><span>Humidity</span><strong>70%</strong></div>'+
+        '<button type="button" class="demo-btn" id="tl-water">Water now</button>'+
+        '<p class="demo-note" id="tl-note">Tap to simulate automatic irrigation.</p>'+
+      '</div>';
+    }
+    if(p.id==="shopee"){
+      return '<div class="demo-card" style="background:var(--p4)">'+
+        '<div class="demo-head"><b>Dataset Snapshot</b><small>Altair AI Studio</small></div>'+
+        '<div class="demo-row"><span>Reviews analysed</span><strong>~2,400</strong></div>'+
+        '<div class="demo-row"><span>Validation</span><strong>10-fold CV</strong></div>'+
+        '<div class="demo-row"><span>Class balance</span><strong>SMOTE</strong></div>'+
+        '<p class="demo-note">Compared Naive Bayes, SVM, Decision Tree &amp; Random Forest.</p>'+
+      '</div>';
+    }
+    if(p.id==="panic-buying-abm"){
+      return '<div class="demo-card" style="background:var(--p2)">'+
+        '<div class="demo-head"><b>Simulation Snapshot</b><small>NetLogo 7.0.4</small></div>'+
+        '<div class="demo-row"><span>Official runs</span><strong>2,550</strong></div>'+
+        '<div class="demo-row"><span>No limit</span><strong>12.98%</strong></div>'+
+        '<div class="demo-row"><span>Limit = 2 items</span><strong>0.81%</strong></div>'+
+        '<p class="demo-note">Mean empty shelves at contagion rate 0.7.</p>'+
+      '</div>';
+    }
+    return '<div class="demo-card" style="padding:12px;background:var(--surface-2)">'+projImg(p)+'</div>';
+  }
+
   function openProject(p){
-    dlg.innerHTML='<div class="dlg-media" style="--tone:var(--'+p.tone+')">'+icon(p.icon)+projImg(p)+'<button class="close" type="button" data-close>Close</button></div><div class="dlg-in"><span class="tag">'+p.status+'</span><h3 id="dlgTitle">'+p.title+'</h3><p class="dlg-sum">'+p.summary+"</p>"+(p.note?'<p class="dlg-note">'+p.note+"</p>":"")+'<h4>The question</h4><p>'+p.question+'</p><h4>How it works</h4><ul>'+p.how.map(function(h){return "<li>"+h+"</li>"}).join("")+'</ul><h4>Tools and methods</h4><div class="dlg-tags">'+p.tags.map(function(t){return '<span class="tag">'+t+"</span>"}).join("")+"</div></div>";
+    var idx=PROJECTS.indexOf(p)+1;
+    var num=(idx<10?"0":"")+idx;
+    var stepsHtml=p.how.slice(0,3).map(function(h,i){
+      return '<li><span class="step-num">0'+(i+1)+'</span><p>'+h+'</p></li>';
+    }).join("");
+    var demoHtml=p.demo?'<a class="btn btn-primary" href="'+p.demo+'" target="_blank" rel="noopener" style="margin-top:14px;width:100%">Open live demo ↗</a>':"";
+    var videoHtml=p.video?'<h4>Project demo</h4><div class="vid-wrap"><iframe src="'+p.video+'" title="'+p.title+' demo" allowfullscreen loading="lazy"></iframe></div>':"";
+    dlg.className="case-dlg";
+    dlg.innerHTML=
+      '<div class="case-top" style="--tone:var(--'+p.tone+')">'+
+        '<span class="case-badge">Case File / '+num+'</span>'+
+        '<button class="close" type="button" data-close>Close</button>'+
+      '</div>'+
+      '<div class="case-head">'+
+        '<h3 id="dlgTitle">'+p.title+'</h3>'+
+        '<span class="case-sub">'+p.status+'</span>'+
+      '</div>'+
+      '<div class="case-grid">'+
+        '<ul class="steps">'+stepsHtml+'</ul>'+
+        '<div>'+buildDemoWidget(p)+demoHtml+'</div>'+
+      '</div>'+
+      '<div class="case-details">'+
+        videoHtml+
+        '<details><summary>Read full technical details</summary>'+
+          '<p style="margin-top:10px">'+p.question+'</p>'+
+          (p.note?'<p class="dlg-note">'+p.note+'</p>':'')+
+          '<h4 style="margin:16px 0 8px;color:var(--accent)">Tools and methods</h4>'+
+          '<div class="dlg-tags">'+p.tags.map(function(t){return '<span class="tag">'+t+'</span>'}).join("")+'</div>'+
+        '</details>'+
+      '</div>';
     dlg.showModal();dropBroken(dlg);
   }
   dlg.addEventListener("click",function(e){if(e.target===dlg||e.target.closest("[data-close]"))dlg.close()});
+
+  document.addEventListener("click",function(e){
+    if(e.target&&e.target.id==="tl-water"){
+      var m=document.getElementById("tl-moist"),n=document.getElementById("tl-note");
+      if(m&&n){
+        var v=parseInt(m.textContent,10)||42,next=v<65?v+16:42;
+        m.textContent=next+"%";
+        n.textContent=next>v?"Soil moisture rose from "+v+"% to "+next+"%.":"Reset to dry soil (42%). Tap again.";
+      }
+    }
+  });
 
   /* ---------- Skills ---------- */
   var groupsEl=$("#groups"),statusEl=$("#skillStatus"),clearBtn=$("#skillClear");
