@@ -84,6 +84,7 @@
     status:"IoT project",
     icon:"sprout",
     tone:"p1",
+    demo:"https://youtu.be/BI-DDqB1HSY?si=pXmbStu83psBo2Yo",
     summary:"Developed an IoT-based plant monitoring and irrigation system that monitors environmental conditions and soil moisture while supporting automated watering.",
     question:"Maintaining healthy plants requires consistent monitoring of environmental conditions and soil moisture. TerraLux explores how IoT technology can support plant care through real-time monitoring, notifications and automated irrigation.",
     how:[
