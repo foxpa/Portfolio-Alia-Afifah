@@ -6,6 +6,3 @@ node_modules/
 .env.*
 *.pem
 *.key
-# Keep personal documents out of a public repo (phone, address, referee details)
-*.pdf
-*.docx
